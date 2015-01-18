@@ -3,7 +3,7 @@ People have a need, but not much time. Let them kick the tires and see how great
 
 Make it fun and easy.
 
-![](https://cloud.githubusercontent.com/assets/120693/5693331/3aba1d2e-9918-11e4-933e-bf296484017a.png)
+![](https://cloud.githubusercontent.com/assets/120693/5693331/3aba1d2e-9918-11e4-933e-bf296484017a.png =250x)
 
 ## Above the Fold
 Like this-
