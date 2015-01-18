@@ -1,11 +1,17 @@
 ## Have a Demo
+People have a need, but not much time. Let them kick the tires and see how great your thing is.
+
+Make it fun and easy.
 
 ## Above the Fold
+Like this-
+
+![](http://content.screencast.com/users/winkler1/folders/Jing/media/83539b61-75f9-4b41-ad4a-868dbc64659e/00000651.png)
 
 ## Make it look good
 First impressions count. Here are [some examples](http://react.rocks/tag/Beautiful).
 
-"But I'm not a designer!", you say. I hear you, friend. Me neither. Bootstrap gets the job done.
+"But I'm not a designer!", you say. I hear you, friend. Me neither. Use Bootstrap, and it'll be tolerable.
 
 ## Interesting/Fun Sample Data
 If you have a spreadsheet...throw some representative data in there.
