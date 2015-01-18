@@ -18,6 +18,8 @@ First impressions count. Here are [some examples](http://react.rocks/tag/Beautif
 ## Interesting/Fun Sample Data
 Is your thing an editor? Don't show an empty screen.  Seed it with some fun content. If you have a spreadsheet...throw some representative data in there.
 
+Drag and drop? What could make that interesting? Just try to visit [this page](http://gaearon.github.io/react-dnd/#/dustbin-interesting) without trying the dustbins...
+
 ![](http://react.rocks/images/converted/react-filtered-multiselect.jpg)
 
 Examples: 
