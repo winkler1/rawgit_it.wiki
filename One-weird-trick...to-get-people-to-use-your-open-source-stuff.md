@@ -16,7 +16,7 @@ First impressions count. Here are [some examples](http://react.rocks/tag/Beautif
 "But I'm not a designer!", you say. I hear you, friend. Me neither. Use Bootstrap, and it'll be tolerable.
 
 ## Interesting/Fun Sample Data
-If you have a spreadsheet...throw some representative data in there.
+Is your thing an editor? Don't show an empty screen.  Seed it with some fun content. If you have a spreadsheet...throw some representative data in there.
 
 ![](http://react.rocks/images/converted/react-filtered-multiselect.jpg)
 
