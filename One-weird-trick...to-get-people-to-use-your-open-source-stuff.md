@@ -24,14 +24,14 @@ Drag and drop? What could make that interesting? Just try to visit [this page](h
 
 Examples: 
 
-## Code Samples are Good
+## Code is Good.
 They help people understand the details and draw them in, to just how easy *your component* is to use. (Example)[http://tomchentw.github.io/react-google-maps/]
 Use one of the many (http://react.rocks/tag/SyntaxHilighter)[Syntax Hilighters] for React.
 
 But..you say.. how do I keep the code DRY and not duplicate code? BinaryMuse is using a Webpack Raw Loader to (pull in the code)[https://github.com/BinaryMuse/react-primer/blob/gh-pages/index.jsx].
 
 
-## Playgrounds are better
+## Playgrounds even Better.
 Playgrounds let the user change code and see the results. Now they really want to install your thing.
 
 [Playground Examples](http://react.rocks/tag/Playground)
